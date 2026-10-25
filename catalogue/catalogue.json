@@ -1,5 +1,115 @@
 [
   {
+    "id": "ozb-amazon-ca09715904",
+    "retailer": "Amazon",
+    "productOrBrand": "Amazon Gift Card",
+    "programs": [],
+    "pointsType": "storeRewards",
+    "offerKind": "discount",
+    "multiplier": null,
+    "discountText": "$10 off $250 spend",
+    "code": "GCOCT10",
+    "channel": "online",
+    "validFrom": "2026-10-19T07:14:26+00:00",
+    "validTo": "2026-10-31T12:59:00+00:00",
+    "sourceURL": "https://www.amazon.com.au/b/10290110051",
+    "editorialNote": "Limited to first 5,000 orders using code at checkout.",
+    "lastVerified": "2026-10-19T07:14:26+00:00"
+  },
+  {
+    "id": "ozb-everyday-rewards-e4ab42be73",
+    "retailer": "Everyday Rewards",
+    "productOrBrand": "Everyday WISH eGift Card",
+    "programs": [
+      "everydayRewards"
+    ],
+    "pointsType": "storeRewards",
+    "offerKind": "discount",
+    "multiplier": null,
+    "discountText": "4% off, $100 minimum spend",
+    "code": null,
+    "channel": "online",
+    "validFrom": "2026-10-18T13:19:54+00:00",
+    "validTo": "2026-11-15T12:59:00+00:00",
+    "sourceURL": "https://www.everyday.com.au/gift-cards/everyday-wish-gift-card-9532f9a0-3a79-4e51-8edf-05fe05589461",
+    "editorialNote": "Limited to one redemption per customer per week; weekly promotional periods apply.",
+    "lastVerified": "2026-10-18T13:19:54+00:00"
+  },
+  {
+    "id": "ozb-coles-7e07f7c72e",
+    "retailer": "Coles",
+    "productOrBrand": "Belong $34 Mobile SIM (25GB)",
+    "programs": [
+      "flybuys"
+    ],
+    "pointsType": "storeRewards",
+    "offerKind": "multiplier",
+    "multiplier": 90.0,
+    "discountText": null,
+    "code": null,
+    "channel": "inStore",
+    "validFrom": "2026-10-21T21:39:59+00:00",
+    "validTo": "2026-10-27T13:00:00+00:00",
+    "sourceURL": "https://files.ozbargain.com.au/upload/454194/132345/screenshot_20261021-144618_2.jpg",
+    "editorialNote": "Activation required; redeemable once per customer.",
+    "lastVerified": "2026-10-21T21:39:59+00:00"
+  },
+  {
+    "id": "ozb-coles-0f9a26e17c",
+    "retailer": "Coles",
+    "productOrBrand": "Google Play / Good Food / TCN Restaurant Gift Cards",
+    "programs": [
+      "flybuys"
+    ],
+    "pointsType": "storeRewards",
+    "offerKind": "multiplier",
+    "multiplier": 20.0,
+    "discountText": null,
+    "code": null,
+    "channel": "inStore",
+    "validFrom": "2026-10-22T06:01:00+00:00",
+    "validTo": "2026-11-03T13:00:00+00:00",
+    "sourceURL": "https://www.coles.com.au/catalogues",
+    "editorialNote": "Bonus Flybuys points redeemable as $10 off a future Coles shop when buying select gift cards in-store.",
+    "lastVerified": "2026-10-22T06:01:00+00:00"
+  },
+  {
+    "id": "ozb-amazon-0c1a0ccad2",
+    "retailer": "Amazon",
+    "productOrBrand": "Amazon Gift Card",
+    "programs": [],
+    "pointsType": "storeRewards",
+    "offerKind": "discount",
+    "multiplier": null,
+    "discountText": "4.5% off $50-$500 Amazon Gift Cards (max $22.50 discount)",
+    "code": null,
+    "channel": "online",
+    "validFrom": "2026-10-25T13:02:56+00:00",
+    "validTo": "2026-11-01T12:59:00+00:00",
+    "sourceURL": "https://samsung.giftbig.com.au/en-au/digital/deal-of-the-week/amazon-com-au-gift-card",
+    "editorialNote": "Discount applies when buying Amazon gift cards via Samsung Wallet, max 3 purchases per user.",
+    "lastVerified": "2026-10-25T13:02:56+00:00"
+  },
+  {
+    "id": "ozb-woolworths-968e825751",
+    "retailer": "Woolworths",
+    "productOrBrand": "Everyday WISH eGift Card",
+    "programs": [
+      "everydayRewards"
+    ],
+    "pointsType": "storeRewards",
+    "offerKind": "discount",
+    "multiplier": null,
+    "discountText": "4% off ($100 minimum spend, max 1 per customer per week)",
+    "code": null,
+    "channel": "online",
+    "validFrom": "2026-10-18T13:19:54+00:00",
+    "validTo": "2026-11-15T12:59:00+00:00",
+    "sourceURL": "https://www.everyday.com.au/gift-cards/everyday-wish-gift-card-9532f9a0-3a79-4e51-8edf-05fe05589461",
+    "editorialNote": "Discount on Everyday WISH gift cards, limited to one redemption per customer per week.",
+    "lastVerified": "2026-10-18T13:19:54+00:00"
+  },
+  {
     "id": "ozb-amazon-au-627073148a",
     "retailer": "Amazon AU",
     "productOrBrand": "Amazon Gift Card",
@@ -34,24 +144,5 @@
     "sourceURL": "https://www.velocityfrequentflyer.com/partners-offers/airlines/virgin-australia-airlines/pick-your-bonus-oct-2026",
     "editorialNote": "Activation required; choose double Points or double Status Credits for eligible flights.",
     "lastVerified": "2026-10-11T19:30:59+00:00"
-  },
-  {
-    "id": "ozb-woolworths-968e825751",
-    "retailer": "Woolworths",
-    "productOrBrand": "Everyday WISH eGift Card",
-    "programs": [
-      "everydayRewards"
-    ],
-    "pointsType": "storeRewards",
-    "offerKind": "discount",
-    "multiplier": null,
-    "discountText": "4% off ($100 minimum spend, max 1 per customer per week)",
-    "code": null,
-    "channel": "online",
-    "validFrom": "2026-10-18T13:19:54+00:00",
-    "validTo": "2026-11-15T12:59:00+00:00",
-    "sourceURL": "https://www.everyday.com.au/gift-cards/everyday-wish-gift-card-9532f9a0-3a79-4e51-8edf-05fe05589461",
-    "editorialNote": "Discount on Everyday WISH gift cards, limited to one redemption per customer per week.",
-    "lastVerified": "2026-10-18T13:19:54+00:00"
   }
 ]
