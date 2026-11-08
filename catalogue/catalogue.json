@@ -1,22 +1,22 @@
 [
   {
-    "id": "ozb-woolworths-b2f2ae401b",
+    "id": "ozb-woolworths-c1325183a3",
     "retailer": "Woolworths",
-    "productOrBrand": "Nintendo eShop, Google Play, Dymocks, Event & Village Cinema Gift Cards",
+    "productOrBrand": "Apple Gift Cards",
     "programs": [
       "everydayRewards"
     ],
     "pointsType": "storeRewards",
-    "offerKind": "discount",
-    "multiplier": null,
-    "discountText": "10% off",
+    "offerKind": "multiplier",
+    "multiplier": 20.0,
+    "discountText": null,
     "code": null,
     "channel": "inStore",
-    "validFrom": "2026-10-30T06:11:06+00:00",
-    "validTo": "2026-11-10T13:00:00+00:00",
-    "sourceURL": "https://www.woolworths.com.au/shop/catalogue",
-    "editorialNote": "Requires scanning Everyday Rewards card in-store; purchase limits apply per gift card type.",
-    "lastVerified": "2026-10-30T06:11:06+00:00"
+    "validFrom": "2026-11-05T06:00:38+00:00",
+    "validTo": "2026-11-17T13:00:00+00:00",
+    "sourceURL": "https://www.woolworths.com.au/shop/catalogue/",
+    "editorialNote": "Limit 10 gift cards per day; in-store only.",
+    "lastVerified": "2026-11-05T06:00:38+00:00"
   },
   {
     "id": "ozb-commbank-yello-0f3a1d70d2",
@@ -76,22 +76,22 @@
     "lastVerified": "2026-10-18T13:19:54+00:00"
   },
   {
-    "id": "ozb-coles-0f9a26e17c",
-    "retailer": "Coles",
-    "productOrBrand": "Google Play / Good Food / TCN Restaurant Gift Cards",
+    "id": "ozb-woolworths-b2f2ae401b",
+    "retailer": "Woolworths",
+    "productOrBrand": "Nintendo eShop, Google Play, Dymocks, Event & Village Cinema Gift Cards",
     "programs": [
-      "flybuys"
+      "everydayRewards"
     ],
     "pointsType": "storeRewards",
-    "offerKind": "multiplier",
-    "multiplier": 20.0,
-    "discountText": null,
+    "offerKind": "discount",
+    "multiplier": null,
+    "discountText": "10% off",
     "code": null,
     "channel": "inStore",
-    "validFrom": "2026-10-22T06:01:00+00:00",
-    "validTo": "2026-11-03T13:00:00+00:00",
-    "sourceURL": "https://www.coles.com.au/catalogues",
-    "editorialNote": "Bonus Flybuys points redeemable as $10 off a future Coles shop when buying select gift cards in-store.",
-    "lastVerified": "2026-10-22T06:01:00+00:00"
+    "validFrom": "2026-10-30T06:11:06+00:00",
+    "validTo": "2026-11-10T13:00:00+00:00",
+    "sourceURL": "https://www.woolworths.com.au/shop/catalogue",
+    "editorialNote": "Requires scanning Everyday Rewards card in-store; purchase limits apply per gift card type.",
+    "lastVerified": "2026-10-30T06:11:06+00:00"
   }
 ]
