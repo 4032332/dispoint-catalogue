@@ -1,22 +1,54 @@
 [
   {
-    "id": "ozb-woolworths-c1325183a3",
-    "retailer": "Woolworths",
-    "productOrBrand": "Apple Gift Cards",
-    "programs": [
-      "everydayRewards"
-    ],
+    "id": "ozb-amazon-au-627073148a",
+    "retailer": "Amazon AU",
+    "productOrBrand": "Amazon Gift Card",
+    "programs": [],
     "pointsType": "storeRewards",
-    "offerKind": "multiplier",
-    "multiplier": 20.0,
-    "discountText": null,
+    "offerKind": "discount",
+    "multiplier": null,
+    "discountText": "$10 off $250 gift card spend",
+    "code": "GCBF10",
+    "channel": "online",
+    "validFrom": "2026-11-09T13:19:54+00:00",
+    "validTo": "2026-11-30T12:59:00+00:00",
+    "sourceURL": "https://www.amazon.com.au/b/10290110051",
+    "editorialNote": "Limited to the first 5,000 orders.",
+    "lastVerified": "2026-11-09T13:19:54+00:00"
+  },
+  {
+    "id": "ozb-sporting-globe-d44ee6ad00",
+    "retailer": "Sporting Globe",
+    "productOrBrand": "Gift Cards",
+    "programs": [],
+    "pointsType": "storeRewards",
+    "offerKind": "discount",
+    "multiplier": null,
+    "discountText": "20% off",
+    "code": null,
+    "channel": "online",
+    "validFrom": "2026-11-10T03:46:10+00:00",
+    "validTo": "2026-11-30T13:00:00+00:00",
+    "sourceURL": "https://www.sportingglobe.com.au/gift-cards/",
+    "editorialNote": "20% off Sporting Globe eGift cards for Black Friday.",
+    "lastVerified": "2026-11-10T03:46:10+00:00"
+  },
+  {
+    "id": "ozb-coles-0f9a26e17c",
+    "retailer": "Coles",
+    "productOrBrand": "The Card Network Gift Cards",
+    "programs": [],
+    "pointsType": "storeRewards",
+    "offerKind": "discount",
+    "multiplier": null,
+    "discountText": "15% off",
     "code": null,
     "channel": "inStore",
-    "validFrom": "2026-11-05T06:00:38+00:00",
-    "validTo": "2026-11-17T13:00:00+00:00",
-    "sourceURL": "https://www.woolworths.com.au/shop/catalogue/",
-    "editorialNote": "Limit 10 gift cards per day; in-store only.",
-    "lastVerified": "2026-11-05T06:00:38+00:00"
+    "validFrom": "2026-11-11T05:00:13+00:00",
+    "validTo": "2026-11-24T13:00:00+00:00",
+    "sourceURL": "https://www.coles.com.au/catalogues",
+    "editorialNote": "Gift card discount deal on select TCN gift cards, excludes variable load cards.",
+    "lastVerified": "2026-11-11T05:00:13+00:00"
   },
   {
     "id": "ozb-commbank-yello-0f3a1d70d2",
@@ -38,60 +70,22 @@
     "lastVerified": "2026-10-01T10:19:44+00:00"
   },
   {
-    "id": "ozb-everyday-rewards-e4ab42be73",
-    "retailer": "Everyday Rewards",
-    "productOrBrand": "Everyday WISH eGift Card",
-    "programs": [
-      "everydayRewards"
-    ],
-    "pointsType": "storeRewards",
-    "offerKind": "discount",
-    "multiplier": null,
-    "discountText": "4% off, $100 minimum spend",
-    "code": null,
-    "channel": "online",
-    "validFrom": "2026-10-18T13:19:54+00:00",
-    "validTo": "2026-11-15T12:59:00+00:00",
-    "sourceURL": "https://www.everyday.com.au/gift-cards/everyday-wish-gift-card-9532f9a0-3a79-4e51-8edf-05fe05589461",
-    "editorialNote": "Limited to one redemption per customer per week; weekly promotional periods apply.",
-    "lastVerified": "2026-10-18T13:19:54+00:00"
-  },
-  {
-    "id": "ozb-woolworths-968e825751",
+    "id": "ozb-woolworths-c1325183a3",
     "retailer": "Woolworths",
-    "productOrBrand": "Everyday WISH eGift Card",
+    "productOrBrand": "Apple Gift Cards",
     "programs": [
       "everydayRewards"
     ],
     "pointsType": "storeRewards",
-    "offerKind": "discount",
-    "multiplier": null,
-    "discountText": "4% off ($100 minimum spend, max 1 per customer per week)",
-    "code": null,
-    "channel": "online",
-    "validFrom": "2026-10-18T13:19:54+00:00",
-    "validTo": "2026-11-15T12:59:00+00:00",
-    "sourceURL": "https://www.everyday.com.au/gift-cards/everyday-wish-gift-card-9532f9a0-3a79-4e51-8edf-05fe05589461",
-    "editorialNote": "Discount on Everyday WISH gift cards, limited to one redemption per customer per week.",
-    "lastVerified": "2026-10-18T13:19:54+00:00"
-  },
-  {
-    "id": "ozb-woolworths-b2f2ae401b",
-    "retailer": "Woolworths",
-    "productOrBrand": "Nintendo eShop, Google Play, Dymocks, Event & Village Cinema Gift Cards",
-    "programs": [
-      "everydayRewards"
-    ],
-    "pointsType": "storeRewards",
-    "offerKind": "discount",
-    "multiplier": null,
-    "discountText": "10% off",
+    "offerKind": "multiplier",
+    "multiplier": 20.0,
+    "discountText": null,
     "code": null,
     "channel": "inStore",
-    "validFrom": "2026-10-30T06:11:06+00:00",
-    "validTo": "2026-11-10T13:00:00+00:00",
-    "sourceURL": "https://www.woolworths.com.au/shop/catalogue",
-    "editorialNote": "Requires scanning Everyday Rewards card in-store; purchase limits apply per gift card type.",
-    "lastVerified": "2026-10-30T06:11:06+00:00"
+    "validFrom": "2026-11-05T06:00:38+00:00",
+    "validTo": "2026-11-17T13:00:00+00:00",
+    "sourceURL": "https://www.woolworths.com.au/shop/catalogue/",
+    "editorialNote": "Limit 10 gift cards per day; in-store only.",
+    "lastVerified": "2026-11-05T06:00:38+00:00"
   }
 ]
