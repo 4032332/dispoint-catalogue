@@ -1,60 +1,39 @@
 [
   {
-    "id": "ozb-coles-0f9a26e17c",
-    "retailer": "Coles",
-    "productOrBrand": "Apple Gift Cards",
+    "id": "ozb-woolworths-7a4f80c7d6",
+    "retailer": "Woolworths",
+    "productOrBrand": "TCN Deluxe, TCN Active, Uber, Google Play, Event Cinemas & DoorDash Gift Cards",
     "programs": [
-      "flybuys"
+      "everydayRewards"
     ],
     "pointsType": "storeRewards",
-    "offerKind": "multiplier",
-    "multiplier": 20.0,
-    "discountText": null,
-    "code": null,
-    "channel": "inStore",
-    "validFrom": "2026-12-02T07:52:00+00:00",
-    "validTo": "2026-12-15T13:00:00+00:00",
-    "sourceURL": "https://www.coles.com.au/catalogues",
-    "editorialNote": "Max 5 gift cards per day; check for tampering before purchase.",
-    "lastVerified": "2026-12-02T07:52:00+00:00"
-  },
-  {
-    "id": "ozb-qantas-marketplace-0df32507b6",
-    "retailer": "Qantas Marketplace",
-    "productOrBrand": "Apple Digital Gift Cards",
-    "programs": [
-      "qantasFF"
-    ],
-    "pointsType": "frequentFlyer",
-    "offerKind": "multiplier",
-    "multiplier": 10.0,
-    "discountText": null,
-    "code": null,
-    "channel": "online",
-    "validFrom": "2026-12-01T14:41:59+00:00",
-    "validTo": "2026-12-09T12:59:00+00:00",
-    "sourceURL": "https://marketplace.qantas.com/au/p/apple-digital-gift-card-au100126615/AU100126615",
-    "editorialNote": "Earn 10 Qantas Points per $1 spent on Apple digital gift cards via Qantas Marketplace.",
-    "lastVerified": "2026-12-01T14:41:59+00:00"
-  },
-  {
-    "id": "ozb-qantas-4d004276e5",
-    "retailer": "Qantas",
-    "productOrBrand": "Classic Flight Rewards",
-    "programs": [
-      "qantasFF"
-    ],
-    "pointsType": "frequentFlyer",
     "offerKind": "discount",
     "multiplier": null,
-    "discountText": "10%-25% off selected reward flights",
+    "discountText": "10% off",
     "code": null,
+    "channel": "inStore",
+    "validFrom": "2026-12-09T06:00:05+00:00",
+    "validTo": "2026-12-22T13:00:00+00:00",
+    "sourceURL": "https://www.woolworths.com.au/",
+    "editorialNote": "Scan Everyday Rewards card in-store for 10% off select gift cards, 16\u201322 December.",
+    "lastVerified": "2026-12-09T06:00:05+00:00"
+  },
+  {
+    "id": "ozb-ticketek-ticketmaster--big-bash-league-108d8fdb26",
+    "retailer": "Ticketek/Ticketmaster (Big Bash League)",
+    "productOrBrand": "BBL match tickets",
+    "programs": [],
+    "pointsType": "storeRewards",
+    "offerKind": "discount",
+    "multiplier": null,
+    "discountText": "20% off selected tickets",
+    "code": "KFC20OFF",
     "channel": "online",
-    "validFrom": "2026-11-30T22:17:42+00:00",
-    "validTo": "2026-12-07T13:00:00+00:00",
-    "sourceURL": "https://www.qantas.com/en-au/frequent-flyer/use-points/classic-flight-rewards/offers",
-    "editorialNote": "Flash sale on points needed for selected Qantas/American Airlines reward flights; economy only, limited months.",
-    "lastVerified": "2026-11-30T22:17:42+00:00"
+    "validFrom": "2026-12-14T02:54:06+00:00",
+    "validTo": "2027-01-17T13:00:00+00:00",
+    "sourceURL": "https://www.bigbash.com.au/kfc-app-promotion",
+    "editorialNote": "Discount applies only to selected categories and matches, via KFC App promotion link.",
+    "lastVerified": "2026-12-14T02:54:06+00:00"
   },
   {
     "id": "ozb-commbank-yello-0f3a1d70d2",
@@ -76,22 +55,22 @@
     "lastVerified": "2026-10-01T10:19:44+00:00"
   },
   {
-    "id": "ozb-coles-ba3470ed58",
+    "id": "ozb-coles-0f9a26e17c",
     "retailer": "Coles",
-    "productOrBrand": "The Card Network gift cards",
+    "productOrBrand": "Apple Gift Cards",
     "programs": [
       "flybuys"
     ],
     "pointsType": "storeRewards",
     "offerKind": "multiplier",
-    "multiplier": 41.0,
+    "multiplier": 20.0,
     "discountText": null,
     "code": null,
-    "channel": "both",
-    "validFrom": "2026-11-25T06:00:04+00:00",
-    "validTo": "2026-12-08T13:00:00+00:00",
-    "sourceURL": "https://www.coles.com.au/catalogues/",
-    "editorialNote": "1,000 bonus Flybuys points when buying select TCN gift cards at Coles.",
-    "lastVerified": "2026-11-25T06:00:04+00:00"
+    "channel": "inStore",
+    "validFrom": "2026-12-02T07:52:00+00:00",
+    "validTo": "2026-12-15T13:00:00+00:00",
+    "sourceURL": "https://www.coles.com.au/catalogues",
+    "editorialNote": "Max 5 gift cards per day; check for tampering before purchase.",
+    "lastVerified": "2026-12-02T07:52:00+00:00"
   }
 ]
